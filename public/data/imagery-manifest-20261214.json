@@ -1,0 +1,276 @@
+{
+  "checked_at": "2026-12-14",
+  "default_after": "2026-12-08",
+  "latest_observed_date": "2026-12-13",
+  "catalogue": "Earth Search / Copernicus Sentinel-2 L2A tile 50NKL",
+  "search_bbox_wgs84": [
+    115.065,
+    4.975,
+    115.155,
+    5.035
+  ],
+  "search_utc": [
+    "2026-10-13",
+    "2026-12-14"
+  ],
+  "notes": "Original 10m TCI; EPSG:32650 aligned pixel crop. 20m SCL nearest neighbour; classes 3,8,9,10 cloud/shadow; separate nodata and other classes 1,7,11. No image generation. Full view uses historical grid, east uses geographically aligned WGS84 bounds.",
+  "scores": {
+    "S2B_50NKL_20261213_0_L2A": [
+      [
+        31.99,
+        0.0,
+        0.35
+      ],
+      [
+        31.32,
+        0.0,
+        0.8
+      ]
+    ],
+    "S2C_50NKL_20261208_0_L2A": [
+      [
+        2.21,
+        0.0,
+        0.5
+      ],
+      [
+        6.48,
+        0.0,
+        0.86
+      ]
+    ],
+    "S2B_50NKL_20261203_0_L2A": [
+      [
+        10.0,
+        0.0,
+        0.38
+      ],
+      [
+        24.88,
+        0.0,
+        0.34
+      ]
+    ],
+    "S2A_50NKL_20261130_0_L2A": [
+      [
+        1.12,
+        0.0,
+        0.3
+      ],
+      [
+        0.41,
+        0.0,
+        0.39
+      ]
+    ],
+    "S2C_50NKL_20261128_0_L2A": [
+      [
+        99.97,
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "S2B_50NKL_20261123_0_L2A": [
+      [
+        0.0,
+        0.0,
+        0.38
+      ],
+      [
+        0.0,
+        0.0,
+        0.63
+      ]
+    ],
+    "S2B_50NKL_20261113_0_L2A": [
+      [
+        11.77,
+        0.0,
+        0.19
+      ],
+      [
+        1.35,
+        0.0,
+        1.11
+      ]
+    ],
+    "S2A_50NKL_20261110_0_L2A": [
+      [
+        100.0,
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "S2C_50NKL_20261108_0_L2A": [
+      [
+        10.87,
+        0.0,
+        0.3
+      ],
+      [
+        7.23,
+        0.0,
+        0.63
+      ]
+    ],
+    "S2B_50NKL_20261103_0_L2A": [
+      [
+        0.0,
+        0.0,
+        0.46
+      ],
+      [
+        0.0,
+        0.0,
+        0.67
+      ]
+    ],
+    "S2C_50NKL_20261029_0_L2A": [
+      [
+        59.51,
+        0.0,
+        0.03
+      ],
+      [
+        99.97,
+        0.0,
+        0.0
+      ]
+    ],
+    "S2B_50NKL_20261024_0_L2A": [
+      [
+        100.0,
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "S2A_50NKL_20261021_0_L2A": [
+      [
+        45.07,
+        0.0,
+        0.42
+      ],
+      [
+        52.42,
+        0.0,
+        0.29
+      ]
+    ],
+    "S2C_50NKL_20261019_0_L2A": [
+      [
+        100.0,
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "S2B_50NKL_20261014_0_L2A": [
+      [
+        1.17,
+        0.0,
+        0.77
+      ],
+      [
+        0.08,
+        0.0,
+        1.12
+      ]
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S2A_50NKL_20261130_0_L2A",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T02:56:32.946000Z",
+      "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_50NKL_20261130_0_L2A",
+      "tile_cloud_pct": 8.291678,
+      "visual_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/N/KL/2026/11/S2A_50NKL_20261130_0_L2A/TCI.tif",
+      "scl_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/N/KL/2026/11/S2A_50NKL_20261130_0_L2A/SCL.tif",
+      "windows": {
+        "all": {
+          "src": "assets/d372fcbbec2e03d4abcb.jpg",
+          "sha256": "d372fcbbec2e03d4abcb96919752be1e7834e22935c20f444a3f8b5b39928d2f",
+          "cloud_shadow_pct": 1.12,
+          "nodata_pct": 0.0,
+          "other_unclassified_pct": 0.3
+        },
+        "east": {
+          "src": "assets/7a63af2eef49df076825.jpg",
+          "sha256": "7a63af2eef49df076825b00b24965ea586c4cc40b48c3379e687695810c8ee51",
+          "cloud_shadow_pct": 0.41,
+          "nodata_pct": 0.0,
+          "other_unclassified_pct": 0.39
+        }
+      }
+    },
+    {
+      "id": "S2C_50NKL_20261208_0_L2A",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T02:56:27.674000Z",
+      "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_50NKL_20261208_0_L2A",
+      "tile_cloud_pct": 38.675609,
+      "visual_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/N/KL/2026/12/S2C_50NKL_20261208_0_L2A/TCI.tif",
+      "scl_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/N/KL/2026/12/S2C_50NKL_20261208_0_L2A/SCL.tif",
+      "windows": {
+        "all": {
+          "src": "assets/5b0fc866ebb18c4e78d5.jpg",
+          "sha256": "5b0fc866ebb18c4e78d5a36bfa93aeea8e6e38df6e9272f5043efa0cea5d8ceb",
+          "cloud_shadow_pct": 2.21,
+          "nodata_pct": 0.0,
+          "other_unclassified_pct": 0.5
+        },
+        "east": {
+          "src": "assets/3dee4e2b4a845c725c8d.jpg",
+          "sha256": "3dee4e2b4a845c725c8d5a8cb189188bc13845142424f01815d821485d81cfd3",
+          "cloud_shadow_pct": 6.48,
+          "nodata_pct": 0.0,
+          "other_unclassified_pct": 0.86
+        }
+      }
+    },
+    {
+      "id": "S2B_50NKL_20261213_0_L2A",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T02:56:30.598000Z",
+      "stac_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_50NKL_20261213_0_L2A",
+      "tile_cloud_pct": 7.509401,
+      "visual_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/N/KL/2026/12/S2B_50NKL_20261213_0_L2A/TCI.tif",
+      "scl_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/N/KL/2026/12/S2B_50NKL_20261213_0_L2A/SCL.tif",
+      "windows": {
+        "all": {
+          "src": "assets/8717a2fc1edb1ece91ca.jpg",
+          "sha256": "8717a2fc1edb1ece91cae29e23fa4a09f08b1047c62e28617cc4a668c831af0d",
+          "cloud_shadow_pct": 31.99,
+          "nodata_pct": 0.0,
+          "other_unclassified_pct": 0.35
+        },
+        "east": {
+          "src": "assets/17135810cd3a01e5b69f.jpg",
+          "sha256": "17135810cd3a01e5b69f84e3d5bf8bc44235d5a1d97edf16bed43ef5ab7446f5",
+          "cloud_shadow_pct": 31.32,
+          "nodata_pct": 0.0,
+          "other_unclassified_pct": 0.8
+        }
+      }
+    }
+  ]
+}
